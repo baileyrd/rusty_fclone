@@ -5,6 +5,12 @@ A duplicate-file finder — a spiritual successor to
 plus an action layer to delete, trash, hardlink, reflink, move, or copy
 what it finds, usable from either a CLI or a desktop GUI.
 
+## Capabilities
+
+- `duplicate-detection`: Fast staged-hashing duplicate file finder
+- `duplicate-actions`: Delete, trash, hardlink, reflink, move or copy duplicates, dry run by default
+- `duplicate-gui`: Desktop GUI with image and audio preview and saved scan profiles
+
 ## Status
 
 Detection (staged hashing, benchmarked faster than fclones on most
